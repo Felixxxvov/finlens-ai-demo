@@ -1,0 +1,48 @@
+# 环境变量与凭据
+.env
+.env.*
+*.env
+*.env.local
+!.env.example
+!.env.*.example
+!*.env.example
+secrets/
+credentials/
+*.pem
+*.key
+*.p12
+*.pfx
+
+# 本地缓存、数据导出和日志
+.cache/
+.local/
+data/raw/
+data/cache/
+*.log
+logs/
+
+# 依赖与生成文件
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.next/
+dist/
+build/
+coverage/
+playwright-report/
+test-results/
+
+# 本机文件
+.DS_Store
+Thumbs.db
+
+# TypeScript / 内部构建和档案
+next-env.d.ts
+*.tsbuildinfo
+.netlify/
+*.zip
+data/private/
